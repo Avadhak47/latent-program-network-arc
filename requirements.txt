@@ -1,0 +1,6 @@
+# Core (PyTorch implementation under lpn/)
+torch>=2.0
+numpy>=1.23
+pyyaml>=6.0
+
+# The dependency-free demo under numpy_lpn/ needs only numpy.

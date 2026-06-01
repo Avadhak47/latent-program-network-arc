@@ -1,0 +1,56 @@
+{
+  "config": {
+    "steps": 900,
+    "batch": 8,
+    "lr": 0.002,
+    "maxg": 16,
+    "d": 32,
+    "latent": 24,
+    "n_enc": 2,
+    "n_dec": 2,
+    "sigma": 0.1,
+    "beta": 0.001,
+    "search_steps": 16,
+    "search_lr": 0.2,
+    "eval_synth": 24,
+    "seed": 0,
+    "out": "/sessions/determined-zealous-wozniak/mnt/outputs/lpn-arc/artifacts",
+    "budget_s": 0.0,
+    "resume": true,
+    "final_restarts": 2,
+    "no_probe": false,
+    "final": true
+  },
+  "n_params": 48003,
+  "trained_steps": 3000,
+  "synth_heldout": {
+    "label": "synth_heldout",
+    "n": 24,
+    "solve@1_search": 6,
+    "solve@2_search": 7,
+    "solve@1_nosearch": 7,
+    "acc@1_search": 0.25,
+    "acc@2_search": 0.2916666666666667,
+    "acc@1_nosearch": 0.2916666666666667
+  },
+  "arc1": {
+    "label": "arc1",
+    "n": 7,
+    "solve@1_search": 0,
+    "solve@2_search": 0,
+    "solve@1_nosearch": 0,
+    "acc@1_search": 0.0,
+    "acc@2_search": 0.0,
+    "acc@1_nosearch": 0.0
+  },
+  "arc2": {
+    "label": "arc2",
+    "n": 3,
+    "solve@1_search": 0,
+    "solve@2_search": 0,
+    "solve@1_nosearch": 0,
+    "acc@1_search": 0.0,
+    "acc@2_search": 0.0,
+    "acc@1_nosearch": 0.0
+  }
+}

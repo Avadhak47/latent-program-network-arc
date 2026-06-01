@@ -1,0 +1,24 @@
+{
+  "trained_steps": 3000,
+  "n_families": 21,
+  "n": 22,
+  "shape_acc": 1.0,
+  "mean_cell_acc": 0.587,
+  "exact_at1": 3,
+  "exact_at2": 3,
+  "exact_at2_rate": 0.136,
+  "per_family": {
+    "color": "0/2",
+    "crop": "1/1",
+    "fill": "0/1",
+    "gravity": "0/3",
+    "identity": "1/2",
+    "mirror": "0/3",
+    "pad": "0/1",
+    "recolor": "1/1",
+    "shift": "0/3",
+    "stretch": "0/2",
+    "swap": "0/1",
+    "tile": "0/2"
+  }
+}

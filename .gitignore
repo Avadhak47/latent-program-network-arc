@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Training/eval outputs (regenerable; keep small JSON artifacts only)
+checkpoints/
+*.pt
+artifacts/*.npz
+*.zip
+
+# Full datasets fetched by download_data.py (keep data/samples/ which is committed)
+data/ARC-AGI-1/
+data/ARC-AGI-2/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,23 @@
+# Small config that trains on a laptop CPU in minutes.
+# Mirrors the dependency-free numpy_lpn demo but in PyTorch.
+model:
+  maxg: 16          # max grid side handled (grids larger than this are skipped)
+  d_model: 64
+  latent: 32
+  n_enc: 2
+  n_dec: 2
+  n_heads: 4
+  d_ff: 128
+  pad_weight: 0.1   # down-weight "outside the grid" cells in the loss
+  shape_weight: 0.5
+  kl_weight: 0.001
+
+train:
+  steps: 4000
+  batch: 8
+  lr: 0.001
+  weight_decay: 0.01
+  warmup: 200
+  grad_clip: 1.0
+  synth_frac: 1.0   # 1.0 = pure synthetic pre-training
+  eval_every: 1000

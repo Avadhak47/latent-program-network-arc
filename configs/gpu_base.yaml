@@ -1,0 +1,27 @@
+# Full-size config for GPU training on the real ARC-AGI datasets.
+# Pre-train on synthetic, then fine-tune mixing in the ARC training split:
+#
+#   python -m lpn.train --config configs/gpu_base.yaml \
+#       --data data/ARC-AGI-1/training --eval_data data/ARC-AGI-1/evaluation
+#
+model:
+  maxg: 30          # ARC grids are at most 30x30
+  d_model: 256
+  latent: 128
+  n_enc: 6
+  n_dec: 6
+  n_heads: 8
+  d_ff: 1024
+  pad_weight: 0.1
+  shape_weight: 0.5
+  kl_weight: 0.001
+
+train:
+  steps: 120000
+  batch: 32
+  lr: 0.0003
+  weight_decay: 0.01
+  warmup: 1000
+  grad_clip: 1.0
+  synth_frac: 0.5   # half synthetic, half real ARC tasks (with augmentation)
+  eval_every: 5000
